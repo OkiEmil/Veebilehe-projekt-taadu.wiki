@@ -4,6 +4,7 @@
 * **Küsimuste lehel** saab vastata meie kümnele imelisele küsimusele
 * **Vastuste lehel** (viimane.html) saab näha oma tulemust!
 
+## Lehe kasutamise protsess
 Meie lehe kasutamise protsess on äärmiselt lihtne:
 1. Vajuta "Alusta" nuppu
 2. Vasta meie kümnele küsimusele
